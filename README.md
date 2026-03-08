@@ -4,6 +4,20 @@ Globally styles all Inspector component headers with custom background colors an
 
 ## Installation
 
+**Via Git URL (recommended):**
+
+Add this line to your project's `Packages/manifest.json`:
+```json
+"com.finalnailstudio.inspectorheaders": "https://github.com/Final-Nail-Studio/inspector-headers.git"
+```
+
+Or in Unity: **Window > Package Manager > + > Add package from git URL** and enter:
+```
+https://github.com/Final-Nail-Studio/inspector-headers.git
+```
+
+**Manual:**
+
 Copy or clone this package into your project's `Packages/` directory so the path is `Packages/com.finalnailstudio.inspectorheaders/`.
 
 ## Usage
