@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.0] - 2026-03-08
+
+### Changed
+- Move collapse/expand button to left side of toolbar
+
 ## [1.0.0] - 2026-03-08
 
 ### Added

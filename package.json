@@ -1,6 +1,6 @@
 {
     "name": "com.finalnailstudio.inspectorheaders",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "displayName": "Inspector Headers",
     "description": "Globally styles Inspector component headers with custom background colors and font styling.",
     "unity": "2021.3",

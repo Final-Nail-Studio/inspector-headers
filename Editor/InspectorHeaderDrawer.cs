@@ -206,8 +206,8 @@ namespace FinalNailStudio.InspectorHeaders
             var icon = EditorGUIUtility.IconContent(allExpanded ? "IN foldout on" : "IN foldout");
             var tooltip = new GUIContent(icon.image, allExpanded ? "Collapse All" : "Expand All");
 
-            EditorGUILayout.BeginHorizontal(EditorStyles.toolbar);
-            GUILayout.FlexibleSpace();
+            EditorGUILayout.BeginHorizontal();
+            GUILayout.Space(3);
 
             if (GUILayout.Button(tooltip, GUIStyle.none, GUILayout.Width(24)))
                 EditorApplication.delayCall += () => SetAllComponentsVisible(!allExpanded);
